@@ -60,5 +60,5 @@ if st.button("🔮 Predict Price"):
     # Convert from log-transformed value back to actual price
     pred = np.expm1(pred_log)
 
-    st.success(f"✅ Predicted Selling Price: ₹{pred:,.0f}")
+    st.success(f" Predicted Selling Price: ₹{pred:,.0f}")
 
